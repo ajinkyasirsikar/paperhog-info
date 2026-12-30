@@ -14,7 +14,7 @@ The iPhone's own backups may include Paperhog's data, depending on your iPhone s
 
 ## If you connect Google Drive
 - **What Paperhog can reach:** only the files and folder it made itself (Google's `drive.file` permission).
-- **What it does:** creates a folder called Paperhog, saves PDFs of your scans in it, and updates them when you change a scan. To avoid duplicates, each PDF carries an ID for its scan.
+- **What it does:** creates a folder called Paperhog, saves PDFs of your scans in it, sorted into the same folders as in the app, and updates them when you change a scan. If you delete a scan and choose to delete its PDFs too, it moves them to your Google Drive bin. To avoid duplicates, each PDF carries an ID for its scan.
 - **What it keeps:** your Google sign-in, in the iPhone's encrypted keychain, and the IDs of the saved files. It never sees your Google password.
 - **Who else gets it:** nobody. Data from Google is not sold, shared, used for ads or used to train AI. It goes only between your iPhone and Google.
 
