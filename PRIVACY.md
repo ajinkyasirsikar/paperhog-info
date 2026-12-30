@@ -23,7 +23,7 @@ Paperhog's use of information received from Google APIs follows the [Google API 
 ## Stopping and deleting
 - In Paperhog's settings, tap **Stop saving to Google Drive**. This removes the sign-in from the iPhone and asks Google to cancel it.
 - You can also remove Paperhog in your [Google Account's connections](https://myaccount.google.com/connections).
-- PDFs already saved stay in your Drive until you delete them there.
+- PDFs already saved stay in your Drive until you delete them there, or choose to delete them when you delete the scan in Paperhog.
 - Deleting Paperhog from your iPhone deletes the scans kept in it. If you connected Google Drive, turn it off first so the sign-in is removed too.
 
 ## Changes and questions
